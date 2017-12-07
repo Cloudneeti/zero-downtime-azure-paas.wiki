@@ -24,3 +24,7 @@
 - [ ] Enable Firewall Security for Cosmos DB
 - [ ] Enable Global Data Replication
 - [ ] Configure consistency level for Global Data Replication
+
+### Monitoring (OMS)
+- [ ] Enable monitoring for Traffic Manager.
+- [ ] Enable monitoring for ASP.Net Web App.
