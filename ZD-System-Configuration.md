@@ -19,3 +19,8 @@
 - [ ] Deploy traffic manager using ARM-Template.
 - [ ] Powershell script to route traffic gradually using weighted method.
 
+### Cosmos DB
+- [ ] Deploy Cosmos DB using ARM-Template.
+- [ ] Enable Firewall Security for Cosmos DB
+- [ ] Enable Global Data Replication
+- [ ] Configure consistency level for Global Data Replication
