@@ -1,6 +1,7 @@
 ## AD and RBAC Configuration
 ### Roles
-- [ ] Configure [Roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) using PSH.
+#### Configure [Roles](https://docs.microsoft.com/en-us/azure/active-directory/role-based-access-built-in-roles) using PSH.
+- [ ] Alex_SiteAdmin
 
 ### Key Vault
 - [ ]  function URL, cosmos db endpoint should be stored in key vault.
