@@ -4,7 +4,7 @@
 - [ ] Alex_SiteAdmin
 
 ### Key Vault
-- [ ]  function URL, cosmos db endpoint should be stored in key vault.
+- [ ]  function URL, cosmos db endpoint and cosmos db primary key should be stored in key vault.
  
 ### Azure Function App
 - [ ] Use managed identity to access key vault for secrets.
