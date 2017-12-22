@@ -6,9 +6,9 @@
 4. Update deploymentPrefix,globalAdminUsername and packageVersion in following command and paste the modified command in powershell window.
 
 `.\Deploy.ps1 -deploymentPrefix '<deployment_prefix_max_7_char>' ``
-`-tenantId '46d804b6-210b-4a4a-9304-83b93e71784d' ``
-`-tenantDomain 'pcidemoxoutlook560.onmicrosoft.com' ``
-`-subscriptionId '0e322896-86cf-4b55-95d9-0e6bdbec1c1c' ``
+`-tenantId '<tenant_id>' ``
+`-tenantDomain '{domain name}.onmicrosoft.com' ``
+`-subscriptionId '<subscription_id>' ``
 `-globalAdminUsername '<user_name>@avyanconsulting.com' ``
 `-location 'eastus' ``
 `-deploymentPassword 'Hcbnt54%kQoNs62' -packageVersion <package version [v1, v2]>`
