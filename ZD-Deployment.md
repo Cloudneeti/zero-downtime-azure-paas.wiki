@@ -12,8 +12,8 @@
 `-location 'eastus' ``
 `-deploymentPassword 'Hcbnt54%kQoNs62' -packageVersion <package version [v1, v2]>`
 5. After deployment succeeded, go to the azure portal, you should be able to see five different resource group
-   * <prefix>-artifacts-rg
-   * <prefix>-backend-rg
-   * <prefix>-operations-rg
-   * <prefix>-workload-<version>-rg
-   * <prefix>-network-rg
+   * {prefix}-artifacts-rg
+   * {prefix}-backend-rg
+   * {prefix}-operations-rg
+   * {prefix}-workload-{version}-rg
+   * {prefix}-network-rg
