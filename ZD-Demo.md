@@ -1,1 +1,29 @@
-demo goes here
+## Zero Downtime Demo
+
+### Steps
+1. Clone the develop branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
+    
+    `git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas`
+
+2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
+
+3. Follow the below sequence and use the command given underneath to demonstrate scenarios.
+
+4. **Scenario 1: SiteAdmin deploys zero downtime version 1**
+    
+   Command :` .\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
+
+5. **Scenario 2: DevOps team deploys the zero downtime version 2**
+
+   Command: `.\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v2`
+
+
+6. **Scenario 2.1 : DevOps verifies that V2 is working**
+
+7. **Scenario 3: DevOps team spins up zero downtime version 2**
+
+   Command: `.\NBME-Demo.ps1 -command Spin -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v2`
+
+8. **scenario 4 : DevOps team removes zero downtime version 1**
+
+   Command: `.\NBME-Demo.ps1 -command remove -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
