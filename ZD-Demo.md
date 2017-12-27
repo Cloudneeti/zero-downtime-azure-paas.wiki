@@ -17,7 +17,7 @@
 
      * Go to "operations" resource group, and open application insight and see the request coming as following.
  
-     * Go to "Availability" section of application insight.
+     * Go to "Availability" section of application insight and see the availability as 100%.
 
      ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
