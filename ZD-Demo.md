@@ -42,7 +42,7 @@
 8.  **Scenario 3.1: *DevOps team verifies v2 getting hit from traffic manager**
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
- * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
+     * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
 
 9. **Scenario 4: DevOps team removes zero downtime version 1**
 
