@@ -1,4 +1,4 @@
-### ``Deployment Steps (Please Refer Demo Page)
+### `Deployment Steps` (Please Refer Demo Page)
 
 1. Clone repository [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas)
 2. Go to folder deployment folder (zero-downtime-azure-paas/deployment)
