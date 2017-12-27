@@ -18,7 +18,7 @@
    * Command : ` .\NBME-Demo.ps1 -command Ping -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
 5. **Scenario 1.1: Site Admin verifies v1 is working**
 
-     * Go to "operations" resource group, and open application insight and see the request coming as following.
+     * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
  
      * Go to "Availability" section of application insight and see the availability as 100%.
 
@@ -39,6 +39,14 @@
 
    Command: `.\NBME-Demo.ps1 -command Spin -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v2`
 
-8. **scenario 4 : DevOps team removes zero downtime version 1**
+8.  **Scenario 3.1: *DevOps team verifies v2 getting hit from traffic manager**
+     * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
+
+ * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
+
+9. **Scenario 4: DevOps team removes zero downtime version 1**
 
    Command: `.\NBME-Demo.ps1 -command remove -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
+
+10. **Scenario 4.1: DevOps team verifies v1 is removed **
+      * Go to "networking-rg" resource group, open application gateway. select Backend Pool section and see target is web app v2 endpoint only.
