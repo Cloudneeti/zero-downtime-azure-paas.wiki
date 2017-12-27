@@ -13,6 +13,8 @@
     
    Command :` .\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
 
+5. **Scenario 1.1: Site Admin verifies v1 is working**
+
 5. **Scenario 2: DevOps team deploys the zero downtime version 2**
 
    Command: `.\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v2`
