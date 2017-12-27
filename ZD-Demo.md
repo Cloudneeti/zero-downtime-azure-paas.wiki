@@ -8,6 +8,7 @@
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
 3. Follow the below sequence and use the command given underneath to demonstrate scenarios.
+   _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
 
 4. **Scenario 1: SiteAdmin deploys zero downtime version 1**
     
