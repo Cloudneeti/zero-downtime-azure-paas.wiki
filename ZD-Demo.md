@@ -11,8 +11,10 @@
 
 4. **Scenario 1: SiteAdmin deploys zero downtime version 1**
     
-   Command :` .\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
+   * Command :` .\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
 
+   **use below command to run web test that will hit the traffic manager endpoint**
+   * Command : ` .\NBME-Demo.ps1 -command Ping -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
 5. **Scenario 1.1: Site Admin verifies v1 is working**
 
      * Go to "operations" resource group, and open application insight and see the request coming as following.
@@ -27,6 +29,10 @@
 
 
 6. **Scenario 2.1 : DevOps verifies that V2 is working**
+
+     * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
+
+
 
 7. **Scenario 3: DevOps team spins up zero downtime version 2**
 
