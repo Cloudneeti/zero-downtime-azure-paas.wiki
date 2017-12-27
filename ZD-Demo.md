@@ -48,5 +48,5 @@
 
    Command: `.\NBME-Demo.ps1 -command remove -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v1`
 
-10. **Scenario 4.1: DevOps team verifies v1 is removed **
+10. **Scenario 4.1: DevOps team verifies v1 is removed**
       * Go to "networking-rg" resource group, open application gateway. select Backend Pool section and see target is web app v2 endpoint only.
