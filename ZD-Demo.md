@@ -10,13 +10,13 @@
 3. Follow the below sequence and use the command given underneath to demonstrate scenarios.
    _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
 
-4. **Scenario 1: SiteAdmin deploys zero downtime version 1**
+4. **Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
     
    * Command :` .\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v1`
 
    **use below command to run web test that will hit the traffic manager endpoint**
    * Command : ` .\NBME-Demo.ps1 -command Ping -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v1`
-5. **Scenario 1.1: Site Admin verifies v1 is working**
+5. **Step 1.1: Site Admin verifies v1 is working**
 
      * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
 
@@ -26,23 +26,23 @@
 
      ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
-5. **Scenario 2: DevOps team deploys the zero downtime version 2**
+5. **Step 2: DevOps team deploys the zero downtime version 2 (deploy time : ~15 min)**
 
    Command: `.\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v2`
 
 
-6. **Scenario 2.1 : DevOps verifies that V2 is working**
+6. **Step 2.1 : DevOps verifies that V2 is working**
 
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
    ![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2.png)
 
    
-7. **Scenario 3: DevOps team spins up zero downtime version 2**
+7. **Step 3: DevOps team spins up zero downtime version 2 (time : ~5 min)**
 
    Command: `.\NBME-Demo.ps1 -command Spin -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v2`
 
-8.  **Scenario 3.1: DevOps team verifies v2 getting hit from traffic manager**
+8.  **Step 3.1: DevOps team verifies v2 getting hit from traffic manager**
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
      * Go to "operations" resource group, and open application insight and see the request operation "getitems-v2" coming as following.
@@ -50,9 +50,9 @@
      ![v2 insight](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2-Working.png)
 
 
-9. **Scenario 4: DevOps team removes zero downtime version 1**
+9. **Step 4: DevOps team removes zero downtime version 1 (time:~5 min)**
 
    Command: `.\NBME-Demo.ps1 -command remove -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v1`
 
-10. **Scenario 4.1: DevOps team verifies v1 is removed**
+10. **Step 4.1: DevOps team verifies v1 is removed**
       * Go to "networking-rg" resource group, open application gateway. select Backend Pool section and see target is web app v2 endpoint only.
