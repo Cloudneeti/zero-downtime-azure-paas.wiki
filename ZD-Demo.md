@@ -19,6 +19,8 @@
 5. **Scenario 1.1: Site Admin verifies v1 is working**
 
      * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
+
+     [v1 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v1-Working.png)
  
      * Go to "Availability" section of application insight and see the availability as 100%.
 
@@ -33,8 +35,9 @@
 
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
+   ![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2.png)
 
-
+   
 7. **Scenario 3: DevOps team spins up zero downtime version 2**
 
    Command: `.\NBME-Demo.ps1 -command Spin -adminEmail '{your_email_id}.avyanconsulting.com' -deploymentPrefix 'prefix' -packageVersion v2`
@@ -42,7 +45,10 @@
 8.  **Scenario 3.1: DevOps team verifies v2 getting hit from traffic manager**
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-     * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
+     * Go to "operations" resource group, and open application insight and see the request operation "getitems-v2" coming as following.
+
+     ![v2 insight](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2-Working.png)
+
 
 9. **Scenario 4: DevOps team removes zero downtime version 1**
 
