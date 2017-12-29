@@ -20,7 +20,7 @@
 
      * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
 
-     [v1 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v1-Working.png)
+    ![v1 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v1-Working.png)
  
      * Go to "Availability" section of application insight and see the availability as 100%.
 
