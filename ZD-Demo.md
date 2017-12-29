@@ -10,7 +10,7 @@
 3. Follow the below sequence and use the command given underneath to demonstrate scenarios.
    _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
 
-4. **Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
+## 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
     
    * Command :` .\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v1`
 
@@ -26,7 +26,7 @@
 
      ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
-5. **Step 2: DevOps team deploys the zero downtime version 2 (deploy time : ~15 min)**
+## 5. **Step 2: DevOps team deploys the zero downtime version 2 (deploy time : ~15 min)**
 
    Command: `.\NBME-Demo.ps1 -command Deploy -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v2`
 
@@ -38,7 +38,7 @@
    ![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2.png)
 
    
-7. **Step 3: DevOps team spins up zero downtime version 2 (time : ~5 min)**
+## 7. **Step 3: DevOps team spins up zero downtime version 2 (time : ~5 min)**
 
    Command: `.\NBME-Demo.ps1 -command Spin -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v2`
 
@@ -50,7 +50,7 @@
      ![v2 insight](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2-Working.png)
 
 
-9. **Step 4: DevOps team removes zero downtime version 1 (time:~5 min)**
+## 9. **Step 4: DevOps team removes zero downtime version 1 (time:~5 min)**
 
    Command: `.\NBME-Demo.ps1 -command remove -adminEmail '{your_email_id_accessto_tenant_domain}' -deploymentPrefix 'prefix' -packageVersion v1`
 
