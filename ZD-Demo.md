@@ -46,7 +46,7 @@
 8.  **Step 3.1: DevOps team verifies v2 getting hit from traffic manager**
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-     * Go to "operations" resource group, and open application insight anaylitics and see the request operation "Get-v2" coming as following.
+     * Go to "operations" resource group, and open application insight anaylitics and see the request operation "Get-v1" and "Get-v2" coming as following.
 
      ![v1-v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-v2-working-request.png)
 
