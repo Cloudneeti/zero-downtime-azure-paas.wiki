@@ -11,10 +11,15 @@
    _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
 
 ## 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
-* Command *:      
-` .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
-`
+```
+.\NBME-Demo.ps1 -Command Deploy -packageVersion v1 `
+                -deploymentPrefix 'prefix' `
+                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
+                -tenantId '{active directory tenant id}' `
+                -tenantDomain '{tenant domain name}' `
+                -deploymentPassword '{alphanumeric password}' `
 
+```
    **use below command to run web test that will hit the traffic manager endpoint**
    * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 5. **Step 1.1: Site Admin verifies v1 is working**
