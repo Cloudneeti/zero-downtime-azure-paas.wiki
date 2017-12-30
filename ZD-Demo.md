@@ -28,7 +28,7 @@
 
      ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
-## 5. **Step 2: DevOps team deploys the zero downtime version 2 (deploy time : ~15 min)**
+## 5. **Step 2: DevOps team deploys the app version 2 (deploy time : ~15 min)**
 
    Command: `\NBME-Demo.ps1 -Command Deploy -packageVersion v2 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
 
@@ -39,7 +39,7 @@
 
    
    
-## 7. **Step 3: DevOps team spins up zero downtime version 2 (time : ~5 min)**
+## 7. **Step 3: DevOps team spins up app version 2 (time : ~5 min)**
 
    Command: `\NBME-Demo.ps1 -Command Spin -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
 
@@ -50,7 +50,7 @@
 
      ![v1-v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-v2-working-request.png)
 
-## 9. **Step 4: DevOps team removes zero downtime version 1 (time:~5 min)**
+## 9. **Step 4: DevOps team removes app version 1 (time:~5 min)**
 
    Command: `\NBME-Demo.ps1 -Command remove -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
 
