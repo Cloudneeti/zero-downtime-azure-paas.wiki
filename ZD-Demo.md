@@ -20,9 +20,9 @@
    * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
 5. **Step 1.1: Site Admin verifies v1 is working**
 
-     * Go to "operations" resource group, and open application insight and see the request operation "getitems-v1" coming as following.
+     * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v1" coming as following.
 
-    ![v1 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v1-Working.png)
+    ![v1 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-working-request.png)
  
      * Go to "Availability" section of application insight and see the availability as 100%.
 
@@ -37,8 +37,7 @@
 
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-   ![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2.png)
-
+   
    
 ## 7. **Step 3: DevOps team spins up zero downtime version 2 (time : ~5 min)**
 
@@ -47,14 +46,15 @@
 8.  **Step 3.1: DevOps team verifies v2 getting hit from traffic manager**
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-     * Go to "operations" resource group, and open application insight and see the request operation "getitems-v2" coming as following.
+     * Go to "operations" resource group, and open application insight anaylitics and see the request operation "Get-v2" coming as following.
 
-     ![v2 insight](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/App-v2-Working.png)
-
+     ![v1-v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-v2-working-request.png)
 
 ## 9. **Step 4: DevOps team removes zero downtime version 1 (time:~5 min)**
 
    Command: `\NBME-Demo.ps1 -Command remove -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
 
 10. **Step 4.1: DevOps team verifies v1 is removed**
-      * Go to "networking-rg" resource group, open application gateway. select Backend Pool section and see target is web app v2 endpoint only.
+      * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v2" coming as following.
+
+![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v2-working-request.png)
