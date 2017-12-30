@@ -1,9 +1,9 @@
-## Zero Downtime Demo
+## How to Guide - Demonstrating Zero Downtime 
 
-### Steps
+# Deployment Steps
 1. Clone the develop branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
-    
-    `git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas`
+`    
+`git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas`
 
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
@@ -11,9 +11,8 @@
    _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
 
 ## 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
-    
-   * Command :` .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
-
+* Command *:      
+` .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 `
 
    **use below command to run web test that will hit the traffic manager endpoint**
