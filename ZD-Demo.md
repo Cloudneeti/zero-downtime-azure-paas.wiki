@@ -12,12 +12,12 @@
 
 ## 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
     
-   * Command :` .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}'
+   * Command :` .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 
 `
 
    **use below command to run web test that will hit the traffic manager endpoint**
-   * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
+   * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 5. **Step 1.1: Site Admin verifies v1 is working**
 
      * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v1" coming as following.
@@ -30,7 +30,7 @@
 
 ## 5. **Step 2: DevOps team deploys the app version 2 (deploy time : ~15 min)**
 
-   Command: `\NBME-Demo.ps1 -Command Deploy -packageVersion v2 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
+   Command: `\NBME-Demo.ps1 -Command Deploy -packageVersion v2 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 
 
 6. **Step 2.1 : DevOps verifies that V2 is working**
@@ -41,7 +41,7 @@
    
 ## 7. **Step 3: DevOps team spins up app version 2 (time : ~5 min)**
 
-   Command: `\NBME-Demo.ps1 -Command Spin -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
+   Command: `\NBME-Demo.ps1 -Command Spin -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 
 8.  **Step 3.1: DevOps team verifies v2 getting hit from traffic manager**
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
@@ -52,7 +52,7 @@
 
 ## 9. **Step 4: DevOps team removes app version 1 (time:~5 min)**
 
-   Command: `\NBME-Demo.ps1 -Command remove -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}`
+   Command: `\NBME-Demo.ps1 -Command remove -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 
 10. **Step 4.1: DevOps team verifies v1 is removed**
       * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v2" coming as following.
