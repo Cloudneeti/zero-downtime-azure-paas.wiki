@@ -17,12 +17,13 @@ Run the following command specific to your environment.
                 -deploymentPrefix 'prefix' `
                 -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                 -tenantId '{active directory tenant id}' `
+                -subscriptionId '{subscription id}' `
                 -tenantDomain '{tenant domain name}' `
                 -deploymentPassword '{alphanumeric password}' `
 
 ```
    **use below command to run web test that will hit the traffic manager endpoint**
-   * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
+   * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -subscriptionId '{subscription id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
 5. **Step 1.1: Site Admin verifies v1 is working**
 
      * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v1" coming as following.
@@ -40,6 +41,7 @@ Run the following command specific to your environment.
                 -deploymentPrefix 'prefix' `
                 -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                 -tenantId '{active directory tenant id}' `
+                -subscriptionId '{subscription id}' `
                 -tenantDomain '{tenant domain name}' `
                 -deploymentPassword '{alphanumeric password}' 
 ```
@@ -59,6 +61,7 @@ Run the following command specific to your environment.
                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                -tenantId '{active directory tenant id}' `
                -tenantDomain '{tenant domain name}' `
+               -subscriptionId '{subscription id}' `
                -deploymentPassword '{alphanumeric password}' 
 ```
 8.  **Step 3.1: DevOps team verifies v2 getting hit from traffic manager**
@@ -76,6 +79,7 @@ Run the following command specific to your environment.
                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                -tenantId '{active directory tenant id}' 
                -tenantDomain '{tenant domain name}' `
+               -subscriptionId '{subscription id}' `
                -deploymentPassword '{alphanumeric password}' 
 ```
 10. **Step 4.1: DevOps team verifies v1 is removed**
