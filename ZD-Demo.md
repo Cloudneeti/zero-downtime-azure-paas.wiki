@@ -24,6 +24,17 @@ Run the following command specific to your environment.
 ```
    **use below command to run web test that will hit the traffic manager endpoint**
    * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -subscriptionId '{subscription id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
+
+### Acceptance Test Criteria
+1. Functional Acceptance Criteria : 
+   1.1 Verify application is working  : Go to traffic manager URL, you should see a form. Enter details to the two text fields (name and email) and press the submit button.
+   1.2 Verify documents in the cosmos database. You should see following fields
+       - Version 1
+       - Value of the name text box and value of the email text box 
+2. Operational Acceptance Criteria : 
+   2.1 Go to Application Insights : query for requests | where name contains "Get-v" ==> You should see version v1 under result table
+   2.2 Go to OMS : Manual configuration for App Insight, Key Vault Analytics, Web App, Activity Logging and Cosmos DB should be working
+
 5. **Step 1.1: Site Admin verifies v1 is working**
 
      * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v1" coming as following.
@@ -56,7 +67,7 @@ Run the following command specific to your environment.
 Run the following command specific to your environment.
 
 ```
-\NBME-Demo.ps1 -Command Spin -packageVersion v1 `
+\NBME-Demo.ps1 -Command Spin -packageVersion v2 `
                -deploymentPrefix 'prefix' `
                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                -tenantId '{active directory tenant id}' `
@@ -86,3 +97,6 @@ Run the following command specific to your environment.
       * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v2" coming as following.
 
 ![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v2-working-request.png)
+
+11. **Acceptance Test Criteria**
+
