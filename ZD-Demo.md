@@ -27,7 +27,10 @@ Run the following command specific to your environment.
 
 ### Acceptance Test Criteria
 1. Functional Acceptance Criteria : 
-   1.1 Verify application is working  : Go to traffic manager URL, you should see a form.
+   1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
+
+https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-front.png
+
    1.2 Verify documents in the cosmos database. You should see following fields
        - Version
        - RequestTime (time when received request)
@@ -63,7 +66,11 @@ Run the following command specific to your environment.
 
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-   
+![v2 frontend](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v2-front.png)
+
+     * Go to Cosmos db and explore the data in Data Explorer section as follows:
+
+![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/data-v2.png)
    
 ## 7. **Step 3: DevOps team spins up app version 2 (time : ~5 min)**
 Run the following command specific to your environment.
