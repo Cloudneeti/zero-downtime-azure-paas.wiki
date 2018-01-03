@@ -37,8 +37,12 @@ Run the following command specific to your environment.
 
 ![data v1](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/data-v1.png)
 2. Operational Acceptance Criteria : 
-   2.1 Go to Application Insights : query for requests | where name contains "Get-v" ==> You should see version v1 under result table
-   2.2 Go to OMS : Manual configuration for App Insight, Key Vault Analytics, Web App, Activity Logging and Cosmos DB should be working
+
+   2.1 Go to Application Insights Analytics and run query `requests | where name contains "Get-v"` ==> You should see version v1 under result table.
+![](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zdt-app-insights-analytics.png)
+![](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zdt-app-insights-query-output.png)
+
+   2.2 Go to OMS and Integrate App Insights with OMS. Steps can be found [here](https://blogs.technet.microsoft.com/msoms/2016/09/26/application-insights-connector-in-oms/).
 
 5. **Step 1.1: Site Admin verifies v1 is working**
 
