@@ -27,10 +27,12 @@ Run the following command specific to your environment.
 
 ### Acceptance Test Criteria
 1. Functional Acceptance Criteria : 
-   1.1 Verify application is working  : Go to traffic manager URL, you should see a form. Enter details to the two text fields (name and email) and press the submit button.
+   1.1 Verify application is working  : Go to traffic manager URL, you should see a form.
    1.2 Verify documents in the cosmos database. You should see following fields
-       - Version 1
-       - Value of the name text box and value of the email text box 
+       - Version
+       - RequestTime (time when received request)
+
+![data v1](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/data-v1.png)
 2. Operational Acceptance Criteria : 
    2.1 Go to Application Insights : query for requests | where name contains "Get-v" ==> You should see version v1 under result table
    2.2 Go to OMS : Manual configuration for App Insight, Key Vault Analytics, Web App, Activity Logging and Cosmos DB should be working
