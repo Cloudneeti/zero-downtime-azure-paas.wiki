@@ -22,8 +22,8 @@ Run the following command specific to your environment.
                 -deploymentPassword '{alphanumeric password}' `
 
 ```
-   **use below command to run web test that will hit the traffic manager endpoint**
-   * Command : ` \NBME-Demo.ps1 -Command Ping -packageVersion v1 -deploymentPrefix 'prefix' -globalAdminEmail '{your_email_id_access_to_tenant_domain}' -tenantId '{active directory tenant id}' -subscriptionId '{subscription id}' -tenantDomain '{tenant domain name}' -deploymentPassword '{alphanumeric password}' `
+   **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different location in 5 minutes interval **
+   
 
 ### Acceptance Test Criteria
 1. Functional Acceptance Criteria : 
