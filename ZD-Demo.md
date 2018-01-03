@@ -22,7 +22,7 @@ Run the following command specific to your environment.
                 -deploymentPassword '{alphanumeric password}' `
 
 ```
-   **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different location in 5 minutes interval **
+   **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different location in 5 minutes interval**
    
 
 ### Acceptance Test Criteria
