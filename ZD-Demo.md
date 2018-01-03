@@ -3,7 +3,7 @@
 # Deployment Steps
 1. Clone the develop branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
 `    
-`git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas`
+`git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas
 
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
