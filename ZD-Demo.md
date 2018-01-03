@@ -29,7 +29,7 @@ Run the following command specific to your environment.
 1. Functional Acceptance Criteria : 
    1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
 
-https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-front.png
+![v1 frontend](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-front.png)
 
    1.2 Verify documents in the cosmos database. You should see following fields
        - Version
