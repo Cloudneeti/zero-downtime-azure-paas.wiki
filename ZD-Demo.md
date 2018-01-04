@@ -20,8 +20,20 @@ Run the following command specific to your environment.
                 -subscriptionId '{subscription id}' `
                 -tenantDomain '{tenant domain name}' `
                 -deploymentPassword '{alphanumeric password}' `
+                -location 'eastus' `
 
 ```
+The above script with do the following
+- Install relevant powershell modules
+- Prompt for the global AD administrator password, required to create service principals and test user credentials for the application to work
+- Resource groups deployed are
+  - <prefix>-artifacts-rg
+  - <prefix>-backend-rg
+  - <prefix>-networking-rg
+  - <prefix>-operations-rg
+  - <prefix>-workload-<version>-rg
+
+
    **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different locations in 5 minutes time interval**
    
 
