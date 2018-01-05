@@ -65,7 +65,7 @@ The above script with do the following
 
    * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v1" coming as following.
 
-    ![v1 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-log.png)
+![v1 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-log.png)
 
     * Go to "Availability" section of application insight and see the availability as 100%.
 
