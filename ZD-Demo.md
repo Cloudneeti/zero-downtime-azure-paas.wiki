@@ -41,13 +41,13 @@ The above script with do the following
 1. Functional Acceptance Criteria : 
    1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
        
-       * User List
+       **User List**
 ![v1 list](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-ui.png)
        
-       * Create New User by Clicking on "Create New" link on List Page.
+       **Create New User by Clicking on "Create New" link on List Page.**
 ![v1 create](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-create.png)
        
-       * Edit user information
+       **Edit user information**
 ![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
    
    1.2 Verify documents in the cosmos database. You should see following fields
