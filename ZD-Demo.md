@@ -63,13 +63,13 @@ The above script with do the following
 
    2.2 Go to OMS and Integrate App Insights with OMS. Steps can be found [here](https://blogs.technet.microsoft.com/msoms/2016/09/26/application-insights-connector-in-oms/).
 
-     * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v1" coming as following.
+    * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v1" coming as following.
 
     ![v1 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-log.png)
 
-     * Go to "Availability" section of application insight and see the availability as 100%.
+    * Go to "Availability" section of application insight and see the availability as 100%.
 
-     ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
+![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
 ## 5. **Step 2: DevOps team deploys the app version 2 (deploy time : ~15 min)**
 Run the following command specific to your environment. 
