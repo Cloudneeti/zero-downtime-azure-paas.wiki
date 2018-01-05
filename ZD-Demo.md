@@ -40,17 +40,20 @@ The above script with do the following
 ### Acceptance Test Criteria
 1. Functional Acceptance Criteria : 
    1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
+       
        * User List
 ![v1 list](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-ui.png)
+       
        * Create New User by Clicking on "Create New" link on List Page.
 ![v1 create](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-create.png)
+       
        * Edit user information
 ![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
    1.2 Verify documents in the cosmos database. You should see following fields
-       - Version
-       - RequestTime (time when received request)
+       - Name
+       - Email
 
-![data v1](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/data-v1.png)
+![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-data.png)
 2. Operational Acceptance Criteria : 
 
    2.1 Go to Application Insights Analytics and run query `requests | where name contains "Get-v"` ==> You should see version v1 under result table.
