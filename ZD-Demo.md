@@ -58,18 +58,16 @@ The above script with do the following
 ![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-data.png)
 2. Operational Acceptance Criteria : 
 
-   2.1 Go to Application Insights Analytics and run query `requests | where name contains "Get-v"` ==> You should see version v1 under result table.
+   2.1 Go to Application Insights Analytics and run query `requests | where name contains "Application Version-v"` ==> You should see version v1 under result table.
 ![](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zdt-app-insights-analytics.png)
 ![](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zdt-app-insights-query-output.png)
 
    2.2 Go to OMS and Integrate App Insights with OMS. Steps can be found [here](https://blogs.technet.microsoft.com/msoms/2016/09/26/application-insights-connector-in-oms/).
 
-5. **Step 1.1: Site Admin verifies v1 is working**
+     * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v1" coming as following.
 
-     * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v1" coming as following.
+    ![v1 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-log.png)
 
-    ![v1 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-working-request.png)
- 
      * Go to "Availability" section of application insight and see the availability as 100%.
 
      ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
