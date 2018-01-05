@@ -116,7 +116,7 @@ Run the following command specific to your environment.
 
      * Go to "operations" resource group, and open application insight anaylitics and see the request operation "Get-v1" and "Get-v2" coming as following.
 
-     ![v1-v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v1-v2-working-request.png)
+![v1 v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1v2-log.png)
 
 ## 9. **Step 4: DevOps team removes app version 1 (time:~5 min)**
 Run the following command specific to your environment.
@@ -130,9 +130,8 @@ Run the following command specific to your environment.
                -deploymentPassword '{alphanumeric password}' 
 ```
 10. **Step 4.1: DevOps team verifies v1 is removed**
-      * Go to "operations" resource group, and open application insight analytics and see the request operation "Get-v2" coming as following.
+      * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v2" coming as following.
 
-![v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v2-working-request.png)
-
+![v2 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-log.png)
 11. **Acceptance Test Criteria**
 
