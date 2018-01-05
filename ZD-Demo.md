@@ -90,11 +90,17 @@ Run the following command specific to your environment.
 
      * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-![v2 frontend](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/v2-front.png)
+     **List Users**
+![v2 ui](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-ui.png)
+
+     **Create New User**
+![v2 create](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-create.png)
+
+     **Edit User Information**
+![v2 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-edit.png)
 
      * Go to Cosmos db and explore the data in Data Explorer section as follows:
-
-![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/data-v2.png)
+![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-data.png)
    
 ## 7. **Step 3: DevOps team spins up app version 2 (time : ~5 min)**
 Run the following command specific to your environment.
