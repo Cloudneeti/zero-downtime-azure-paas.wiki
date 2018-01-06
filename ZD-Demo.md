@@ -123,6 +123,12 @@ Run the following command specific to your environment.
 
 ![v1 v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1v2-log.png)
 
+
+> ### At this moment 
+> - V1 and v2 are both in the App gateway backend pool
+> - Existing users (current users) who are using the application (v1) **will** continue to use v1 (try it with chrome browser)
+> - New users coming to the application **will** experience v2 (try it with chrome incognito)
+
 ## 9. **Step 4: DevOps team removes app version 1 (time:~5 min)**
 Run the following command specific to your environment.
 ```
