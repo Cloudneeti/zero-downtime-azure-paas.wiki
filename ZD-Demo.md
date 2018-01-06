@@ -58,7 +58,12 @@ The above script with do the following
 ![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-data.png)
 2. Operational Acceptance Criteria : 
 
-   2.1 Go to Application Insights Analytics and run query `requests | where name contains "Application Version-v"` ==> You should see version v1 under result table.
+   2.1 Go to Application Insights Analytics and run query 
+```
+requests | where name contains "Application Version-v"
+``` 
+ You should see version v1 under result table.  
+
 ![](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zdt-app-insights-analytics.png)
 
    2.2 Go to OMS and Integrate App Insights with OMS. Steps can be found [here](https://blogs.technet.microsoft.com/msoms/2016/09/26/application-insights-connector-in-oms/).
