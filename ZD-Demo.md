@@ -1,3 +1,14 @@
+## Structure of the Wiki
+## Table of Content
+a. Objective of the POC
+b. Prerequisites (e.g. subscription, global ad admin id and password)
+c. Scenario Demo (should match with ZDT sequence of demo)
+   c.1 Deployment-1
+   c.2 Verification-1
+   c.3 Deployment-2
+   c.4 Verification-2
+   c.5...
+
 ## How to Guide - Demonstrating Zero Downtime 
 
 # Deployment Steps
