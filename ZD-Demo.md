@@ -159,9 +159,12 @@ Run the following command specific to your environment.
       * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v2" coming as following.
 
 ![v2 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-log.png)
-##11. **Acceptance Test Criteria**
 
-## 12. Clear Deployment 
+Verification steps -
+1. Login to Azure Portal / Subscription
+2. Check if all the ResourceGroup with version 1 and deploymentPrefix are removed.
+
+## 11. Clear Deployment 
 Run this command to clear all the resources deployed during the demo.
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v2 `
@@ -175,5 +178,5 @@ Run this command to clear all the resources deployed during the demo.
 
 Verification steps -
 1. Login to Azure Portal / Subscription
-1. Check if all the ResourceGroup with deploymentPrefix is cleared.
+2. Check if all the ResourceGroup with deploymentPrefix is cleared.
 
