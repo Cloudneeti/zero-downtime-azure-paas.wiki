@@ -3,26 +3,46 @@
 ## Table of Contents
 
 a. Objective of the POC  
-b. Prerequisites (e.g. subscription, global ad admin id and password)  
-c. Scenario Demo (should match with ZDT sequence of demo)  
-   c.1 Deployment-1  
-   c.2 Verification-1  
-   c.3 Deployment-2  
-   c.4 Verification-2  
-   c.5...
+b. Prerequisites  
+c. Deployment Steps
+d. Demo Scenarios
+   d.1 Site admin 
+         DEPLOYS entire stack containing V1
+         Monitors traffic
+   d.2 Site Admin 
+         DEPLOYS v2 stack. No production traffic to v2
+         Monitors traffic. 
+   d.3 DevOps team 
+         VERIFIES V2 is working fine
+         Monitors traffic
+   d.4 Site admin and DevOps
+         Puts v2 in rotation. Some live traffic to v2
+         Monitors traffic
+   d.5 Site admin and DevOps
+         Deprecates v1
 
-## How to Guide - Demonstrating Zero Downtime 
+e. Clear Deployment 
 
-# Deployment Steps
+# How to Guide - Demonstrating Zero Downtime 
+a. Objective of the POC  
+     Proof for an Azure PaaS Deployment Architecture
+     Provide a foundational Architecture to form the basis of new greenfield deployment patterns for NBME’s Azure adoption
+
+b. Prerequisites 
+1. Access to codebase (download the code base)
+2. Azure tenant id and tenant domain name
+3. Azure subscription
+4. Access to subscription as global admin  and password
+
+c. Deployment Steps
 1. Clone the develop branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
 `    
 `git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas
 
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
-3. Follow the below sequence and use the command given underneath to demonstrate scenarios.
-   _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
-
+d. Demo Scenarios
+ 
 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
 Run the following command specific to your environment.
 ```
