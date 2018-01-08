@@ -71,10 +71,10 @@ The above script with add following components
    
 
 #### Monitors traffic: Verification steps
-1. Functional Acceptance Criteria : 
-   1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
+1. Functional Acceptance Criteria :  
+     1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
    
-   **User List**
+   **User List** 
 ![v1 list](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-ui.png)
        
    **Create New User by Clicking on "Create New" link on List Page.**
@@ -83,11 +83,12 @@ The above script with add following components
    **Edit user information by Clicking on "Edit" link on List Page.**
 ![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
        
-   2. Verify documents in the cosmos database. You should see following fields
+   **Verify documents in the cosmos database. You should see following fields** 
        - Name
-       - Email
+       - Email 
+    
+ ![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/VerifyDocsInCosmosDB.png)
 
-![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/VerifyDocsInCosmosDB.png)
 2. Operational Acceptance Criteria : 
 
    2.1 Go to Application Insights Analytics and run query 
