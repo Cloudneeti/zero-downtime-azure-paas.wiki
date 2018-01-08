@@ -185,7 +185,7 @@ Verification steps -
 ## 11. Clear Deployment 
 Run this command to clear all the resources deployed during the demo.
 ```
-.\NBME-Demo.ps1 -Command Deploy -packageVersion v2 `
+.\NBME-Demo.ps1 -Command ClearAllResources -packageVersion v2 `
                 -deploymentPrefix 'prefix' `
                 -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                 -tenantId '{active directory tenant id}' `
