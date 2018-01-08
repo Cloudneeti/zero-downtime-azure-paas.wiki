@@ -6,20 +6,20 @@ a. Objective of the POC
 b. Prerequisites  
 c. Deployment Steps
 d. Demo Scenarios
-   d.1 Site admin 
-         DEPLOYS entire stack containing V1
-         Monitors traffic
-   d.2 Site Admin 
-         DEPLOYS v2 stack. No production traffic to v2
-         Monitors traffic. 
-   d.3 DevOps team 
-         VERIFIES V2 is working fine
-         Monitors traffic
-   d.4 Site admin and DevOps
-         Puts v2 in rotation. Some live traffic to v2
-         Monitors traffic
-   d.5 Site admin and DevOps
-         Deprecates v1
+   * 1 Site admin 
+        * DEPLOYS entire stack containing V1
+        * Monitors traffic
+   * 2 Site Admin 
+        * DEPLOYS v2 stack. No production traffic to v2
+        * Monitors traffic. 
+   * 3 DevOps team 
+        * VERIFIES V2 is working fine
+        * Monitors traffic
+   * 4 Site admin and DevOps
+        * Puts v2 in rotation. Some live traffic to v2
+        * Monitors traffic
+   * 5 Site admin and DevOps
+        * Deprecates v1
 
 e. Clear Deployment 
 
