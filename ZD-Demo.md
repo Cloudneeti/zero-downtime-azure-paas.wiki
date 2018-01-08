@@ -42,7 +42,7 @@ e. Clear Deployment
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
 ### d. Demo Scenarios
-#### 1 DEPLOYS entire stack containing V1 
+#### d.1 DEPLOYS entire stack containing V1 
  1. DEPLOYS entire stack containing V1 (deploy time: 20-25 min)**
     Run the following command specific to your environment.
 ```
@@ -109,7 +109,7 @@ requests | where name contains "Application Version-v"
 
 ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
-## 5. **Step 2: DevOps team deploys the app version 2 (deploy time : ~15 min)**
+#### d.2DEPLOYS v2 stack. No production traffic to v2 (deploy time : ~15 min)**
 Run the following command specific to your environment. 
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v2 `
