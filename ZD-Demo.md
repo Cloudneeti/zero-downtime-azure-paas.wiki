@@ -23,7 +23,7 @@ c. Scenario Demo (should match with ZDT sequence of demo)
 3. Follow the below sequence and use the command given underneath to demonstrate scenarios.
    _(Please Note: The .\NBME-Demo.ps1 uses command from script .\Deploy.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\NBME-Demo.ps1 script in editor and edit the required values)_
 
-## 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
+4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
 Run the following command specific to your environment.
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 `
