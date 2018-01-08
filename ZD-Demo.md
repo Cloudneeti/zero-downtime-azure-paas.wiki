@@ -61,7 +61,7 @@ The above script with do the following
 ![v1 create](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-create.png)
        
    **Edit user information**
-![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
+![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/VerifyDocsInCosmosDB.png)
    
    1.2 Verify documents in the cosmos database. You should see following fields
        
