@@ -1,4 +1,4 @@
-## Structure of the Wiki
+## Work in Progress
 
 ## Table of Contents
 
