@@ -44,7 +44,7 @@ The above script with do the following
   - < prefix>-backend-rg
   - < prefix>-networking-rg
   - < prefix>-operations-rg
-  - < prefix>-workload-<version>-rg
+  - < prefix>-workload-{version}-rg
 
 
    **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different locations in 5 minutes time interval**
