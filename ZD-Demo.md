@@ -70,7 +70,7 @@ The above script with add following components
    **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different locations in 5 minutes time interval**
    
 
-### Monitors traffic: Verification steps
+Monitors traffic: Verification steps
 1. Functional Acceptance Criteria : 
    1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
    
@@ -80,11 +80,9 @@ The above script with add following components
    **Create New User by Clicking on "Create New" link on List Page.**
 ![v1 create](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-create.png)
        
-   **Edit user information**
-
+   **Edit user information by Clicking on "Edit" link on List Page.**
 ![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
-
-   
+       
    1.2 Verify documents in the cosmos database. You should see following fields
        
        - Name
