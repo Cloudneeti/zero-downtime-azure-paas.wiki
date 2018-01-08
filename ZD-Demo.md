@@ -61,14 +61,16 @@ The above script with do the following
 ![v1 create](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-create.png)
        
    **Edit user information**
-![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/VerifyDocsInCosmosDB.png)
+
+![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
+
    
    1.2 Verify documents in the cosmos database. You should see following fields
        
        - Name
        - Email
 
-![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-data.png)
+![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/VerifyDocsInCosmosDB.png)
 2. Operational Acceptance Criteria : 
 
    2.1 Go to Application Insights Analytics and run query 
