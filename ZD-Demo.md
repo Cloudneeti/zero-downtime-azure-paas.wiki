@@ -4,8 +4,8 @@
 
 a. Objective of the POC  
 b. Prerequisites  
-c. Deployment Steps
-d. Demo Scenarios
+c. Deployment Steps   
+d. Demo Scenarios 
    * 1 Site admin 
         * DEPLOYS entire stack containing V1
         * Monitors traffic
@@ -23,26 +23,26 @@ d. Demo Scenarios
 
 e. Clear Deployment 
 
-# How to Guide - Demonstrating Zero Downtime 
-a. Objective of the POC  
+## How to Guide - Demonstrating Zero Downtime 
+### a. Objective of the POC  
      Proof for an Azure PaaS Deployment Architecture
      Provide a foundational Architecture to form the basis of new greenfield deployment patterns for NBME’s Azure adoption
 
-b. Prerequisites 
+### b. Prerequisites 
 1. Access to codebase (download the code base)
 2. Azure tenant id and tenant domain name
 3. Azure subscription
 4. Access to subscription as global admin  and password
 
-c. Deployment Steps
+### c. Deployment Steps
 1. Clone the develop branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
 `    
 `git clone -b develop https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas
 
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
-d. Demo Scenarios
- 
+### d. Demo Scenarios
+#### 1 DEPLOYS entire stack containing V1 
  1. DEPLOYS entire stack containing V1 (deploy time: 20-25 min)**
     Run the following command specific to your environment.
 ```
@@ -70,7 +70,7 @@ The above script with add following components
    **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different locations in 5 minutes time interval**
    
 
-Monitors traffic: Verification steps
+#### Monitors traffic: Verification steps
 1. Functional Acceptance Criteria : 
    1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
    
@@ -83,8 +83,7 @@ Monitors traffic: Verification steps
    **Edit user information by Clicking on "Edit" link on List Page.**
 ![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
        
-   1.2 Verify documents in the cosmos database. You should see following fields
-       
+   2. Verify documents in the cosmos database. You should see following fields
        - Name
        - Email
 
