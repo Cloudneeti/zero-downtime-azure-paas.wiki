@@ -5,7 +5,6 @@
 a. Objective of the POC  
 b. Prerequisites  
 c. Deployment Steps
-
 d. Demo Scenarios
    d.1 Site admin 
          DEPLOYS entire stack containing V1
@@ -44,8 +43,8 @@ c. Deployment Steps
 
 d. Demo Scenarios
  
-4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 20-25 min)**
-Run the following command specific to your environment.
+ 1. DEPLOYS entire stack containing V1 (deploy time: 20-25 min)**
+    Run the following command specific to your environment.
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 `
                 -deploymentPrefix 'prefix' `
@@ -57,7 +56,7 @@ Run the following command specific to your environment.
                 -location 'eastus' `
 
 ```
-The above script with do the following
+The above script with add following components
 - Install relevant powershell modules
 - Prompt for the global AD administrator password, required to create service principals and test user credentials for the application to work
 - Resource groups deployed are
@@ -71,7 +70,7 @@ The above script with do the following
    **A web test gets deployed along with v1 version that hits the traffic manager endpoint, the web test does ping the traffic manager endpoint from 5 different locations in 5 minutes time interval**
    
 
-### Acceptance Test Criteria
+### Monitors traffic: Verification steps
 1. Functional Acceptance Criteria : 
    1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
    
