@@ -23,7 +23,8 @@
 
 # Demo Scenarios
 ## 1 STEP 1: Site Admin DEPLOYS entire stack containing V1 
-  **deploy time:** 20-25 min
+  **deploy time:** 20-25 min  
+
     Run the following command specific to your environment.
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 `
