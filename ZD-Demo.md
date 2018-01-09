@@ -1,4 +1,3 @@
-## Work in Progress
 
 ## Table of Contents
 
