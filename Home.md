@@ -40,9 +40,9 @@ e. Clear Deployment
 
 2. Go to deployment folder "zero-downtime-azure-paas\deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 
-### d. Demo Scenarios
-* #### d.1 DEPLOYS entire stack containing V1 
- 1. DEPLOYS entire stack containing V1 (deploy time: 20-25 min)**
+# Demo Scenarios
+## 1 STEP 1: Site Admin DEPLOYS entire stack containing V1 
+  **deploy time:** 20-25 min
     Run the following command specific to your environment.
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v1 `
@@ -109,7 +109,9 @@ requests | where name contains "Application Version-v"
 
 ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
-* #### d.2DEPLOYS v2 stack. No production traffic to v2 (deploy time : ~15 min)**
+## 2 STEP 2: Site Admin DEPLOYS v2 stack. No production traffic to v2 
+  **deploy time :** ~15 min
+
 Run the following command specific to your environment. 
 ```
 .\NBME-Demo.ps1 -Command Deploy -packageVersion v2 `
@@ -133,12 +135,13 @@ Run the following command specific to your environment.
      **Edit User Information**
 ![v2 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-edit.png)
 
-* #### d.3 DevOps team VERIFIES V2 is working fine. No production traffic to v2
+## STEP 3: DevOps team VERIFIES V2 is working fine. No production traffic to v2
 1. Go to Cosmos db and explore the data in Data Explorer section as follows. Verify application version field  :
 
 ![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-data.png)
    
-* #### d.4  Site admin and DevOps puts v2 in rotation (spin up v2). Some live traffic to v2 (time : ~5 min)
+## 4  STEP 4: Site admin and DevOps puts v2 in rotation (spin up v2). Some live traffic to v2 
+    **deployment time :** ~5 min
 
 Run the following command specific to your environment.
 
@@ -168,7 +171,8 @@ Run the following command specific to your environment.
 > - New users coming to the application **will** experience v2 (try it with chrome incognito)
 
 
-* #### d.5  Site admin and DevOps - Deprecates v1  (time:~5 min)
+## STEP 5:  Site admin and DevOps - Deprecates v1  
+   **deployment time:** ~5 min
 
 Run the following command specific to your environment.
 ```
@@ -189,7 +193,7 @@ Run the following command specific to your environment.
 2. Login to Azure Portal / Subscription
 3. Check if all the ResourceGroup with version 1 and deploymentPrefix are removed.
 
-### e. Clear Deployment 
+## STEP 6: Clear Deployment 
 
 Run following command to clear all the resources deployed during the demo.
 ```
