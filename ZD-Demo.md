@@ -24,8 +24,8 @@ e. Clear Deployment
 
 ## How to Guide - Demonstrating Zero Downtime 
 ### a. Objective of the POC  
-     Proof for an Azure PaaS Deployment Architecture
-     Provide a foundational Architecture to form the basis of new greenfield deployment patterns for NBME’s Azure adoption
+*  Proof for an Azure PaaS Deployment Architecture
+*  Provide a foundational Architecture to form the basis of new greenfield deployment patterns for NBME’s Azure adoption.
 
 ### b. Prerequisites 
 1. Access to codebase (download the code base)
