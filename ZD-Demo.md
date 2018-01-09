@@ -169,7 +169,7 @@ Run the following command specific to your environment.
 > - New users coming to the application **will** experience v2 (try it with chrome incognito)
 
 
-#### d.4  Site admin and DevOps - Deprecates v1  (time:~5 min)
+#### d.5  Site admin and DevOps - Deprecates v1  (time:~5 min)
 
 Run the following command specific to your environment.
 ```
