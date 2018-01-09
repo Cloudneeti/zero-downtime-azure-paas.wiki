@@ -190,8 +190,9 @@ Run the following command specific to your environment.
 2. Login to Azure Portal / Subscription
 3. Check if all the ResourceGroup with version 1 and deploymentPrefix are removed.
 
-## 11. Clear Deployment 
-Run this command to clear all the resources deployed during the demo.
+### e. Clear Deployment 
+
+Run following command to clear all the resources deployed during the demo.
 ```
 .\NBME-Demo.ps1 -Command ClearAllResources -packageVersion v2 `
                 -deploymentPrefix 'prefix' `
