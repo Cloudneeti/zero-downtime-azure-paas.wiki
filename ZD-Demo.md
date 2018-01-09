@@ -134,11 +134,13 @@ Run the following command specific to your environment.
      **Edit User Information**
 ![v2 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-edit.png)
 
-2. Go to Cosmos db and explore the data in Data Explorer section as follows:
+#### d.3 DevOps team VERIFIES V2 is working fine. No production traffic to v2
+1. Go to Cosmos db and explore the data in Data Explorer section as follows. Verify application version field  :
 
 ![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-data.png)
    
-## 7. **Step 3: DevOps team spins up app version 2 (time : ~5 min)**
+#### d.4  Site admin and DevOps puts v2 in rotation (spin up v2). Some live traffic to v2 (time : ~5 min)
+
 Run the following command specific to your environment.
 
 ```
@@ -150,10 +152,13 @@ Run the following command specific to your environment.
                -subscriptionId '{subscription id}' `
                -deploymentPassword '{alphanumeric password}' 
 ```
-8.  **Step 3.1: DevOps team verifies v2 getting hit from traffic manager**
-     * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
-     * Go to "operations" resource group, and open application insight anaylitics and see the request operation "Application Version-v1" and "Application Version-v2" coming as following.
+#### Monitors traffic: Verification steps
+
+* DevOps team verifies v2 getting hit from traffic manager
+1. Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
+
+2. Go to "operations" resource group, and open application insight anaylitics and see the request operation "Application Version-v1" and "Application Version-v2" coming as following.
 
 ![v1 v2 working](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1v2-log.png)
 
