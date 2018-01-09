@@ -144,7 +144,7 @@ Run the following command specific to your environment.
 Run the following command specific to your environment.
 
 ```
-\NBME-Demo.ps1 -Command Spin -packageVersion v2 `
+.\NBME-Demo.ps1 -Command Spin -packageVersion v2 `
                -deploymentPrefix 'prefix' `
                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                -tenantId '{active directory tenant id}' `
@@ -168,10 +168,12 @@ Run the following command specific to your environment.
 > - Existing users (current users) who are using the application (v1) **will** continue to use v1 (try it with chrome browser)
 > - New users coming to the application **will** experience v2 (try it with chrome incognito)
 
-## 9. **Step 4: DevOps team removes app version 1 (time:~5 min)**
+
+#### d.4  Site admin and DevOps - Deprecates v1  (time:~5 min)
+
 Run the following command specific to your environment.
 ```
-\NBME-Demo.ps1 -Command remove -packageVersion v1 `
+.\NBME-Demo.ps1 -Command remove -packageVersion v1 `
                -deploymentPrefix 'prefix' `
                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
                -tenantId '{active directory tenant id}' 
@@ -179,14 +181,14 @@ Run the following command specific to your environment.
                -subscriptionId '{subscription id}' `
                -deploymentPassword '{alphanumeric password}' 
 ```
-10. **Step 4.1: DevOps team verifies v1 is removed**
-      * Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v2" coming as following.
+#### Monitors traffic: Verification steps
+* DevOps team verifies v1 is removed**
+1. Go to "operations" resource group, and open application insight analytics and see the request operation "Application Version-v2" coming as following.
 
 ![v2 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-log.png)
 
-Verification steps -
-1. Login to Azure Portal / Subscription
-2. Check if all the ResourceGroup with version 1 and deploymentPrefix are removed.
+2. Login to Azure Portal / Subscription
+3. Check if all the ResourceGroup with version 1 and deploymentPrefix are removed.
 
 ## 11. Clear Deployment 
 Run this command to clear all the resources deployed during the demo.
