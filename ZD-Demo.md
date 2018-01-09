@@ -122,9 +122,8 @@ Run the following command specific to your environment.
                 -deploymentPassword '{alphanumeric password}' 
 ```
 
-6. **Step 2.1 : DevOps verifies that V2 is working**
-
-     * Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
+#### Monitors traffic: Verification steps
+1. Go to "workload-v2-rg" resource group, open webapp-v2 and get endpoint url. browse the web app url you would be able to see the user interface as follows:
 
      **List Users**
 ![v2 ui](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-ui.png)
@@ -135,7 +134,8 @@ Run the following command specific to your environment.
      **Edit User Information**
 ![v2 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-edit.png)
 
-     * Go to Cosmos db and explore the data in Data Explorer section as follows:
+2. Go to Cosmos db and explore the data in Data Explorer section as follows:
+
 ![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-data.png)
    
 ## 7. **Step 3: DevOps team spins up app version 2 (time : ~5 min)**
