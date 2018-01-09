@@ -105,7 +105,8 @@ requests | where name contains "Application Version-v"
 
 ![v1 log](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-log.png)
 
-    * Go to "Availability" section of application insight and see the availability as 100%.
+
+   * Go to "Availability" section of application insight and see the availability as 100%.
 
 ![availability](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/avail-100.png)
 
