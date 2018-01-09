@@ -1,29 +1,10 @@
-
-## Table of Contents
-
-a. Objective of the POC  
-b. Prerequisites  
-c. Deployment Steps   
-d. Demo Scenarios 
-   * 1 Site admin 
-        * DEPLOYS entire stack containing V1
-        * Monitors traffic
-   * 2 Site Admin 
-        * DEPLOYS v2 stack. No production traffic to v2
-        * Monitors traffic. 
-   * 3 DevOps team 
-        * VERIFIES V2 is working fine
-        * Monitors traffic
-   * 4 Site admin and DevOps
-        * Puts v2 in rotation. Some live traffic to v2
-        * Monitors traffic
-   * 5 Site admin and DevOps
-        * Deprecates v1
-
-e. Clear Deployment 
+> ##  
+> ## Please refer to the slide deck  [Zero Downtime Architecture.PPTX](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/develop/Solution_Architecture/Zero-Downtime%20Architecture.pptx)
+> ##  
 
 ## How to Guide - Demonstrating Zero Downtime 
 ### a. Objective of the POC  
+*  Understand how to manage Zero-downtime in an Azure PaaS: specifically - Assume a three tier application, changes to any of the tier should not cause downtime even during production deployment.
 *  Proof for an Azure PaaS Deployment Architecture
 *  Provide a foundational Architecture to form the basis of new greenfield deployment patterns for NBME’s Azure adoption.
 
@@ -31,7 +12,7 @@ e. Clear Deployment
 1. Access to codebase (download the code base)
 2. Azure tenant id and tenant domain name
 3. Azure subscription
-4. Access to subscription as global admin  and password
+4. Access to subscription as Azure Active Directory global admin and password. (Global AD user should be granted Owner/Contributor access to the Azure Subscription. Left Navigation Bar > Subscriptions > Select subscription > Access Control (IAM) > **+ Add**
 
 ### c. Deployment Steps
 1. Clone the develop branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
