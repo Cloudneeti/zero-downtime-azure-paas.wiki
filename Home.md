@@ -68,7 +68,7 @@ The above script with add following components
        - Name
        - Email 
     
- ![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/VerifyDocsInCosmosDB.png)
+ ![v1 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/cosmosdb_v1.png)
 
 2. Operational Acceptance Criteria : 
 
@@ -119,8 +119,9 @@ Run the following command specific to your environment.
 
 ## STEP 3: DevOps team VERIFIES V2 is working fine. No production traffic to v2
 1. Go to Cosmos db and explore the data in Data Explorer section as follows. Verify application version field  :
+In azure portal navigate to the <prefix>-backend-rg-->Open the CosmosDB resource (<prefix>-zdt-cmdb)-->Open the Data explorer as shown below.
 
-![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-data.png)
+![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/cosmosdb_v2.png)
    
 ## 4  STEP 4: Site admin and DevOps puts v2 in rotation (spin up v2). Some live traffic to v2 
     **deployment time :** ~5 min
