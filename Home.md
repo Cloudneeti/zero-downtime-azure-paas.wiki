@@ -65,6 +65,8 @@ The above script with add following components
 ![v1 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v1-edit.png)
        
    **Verify documents in the cosmos database. You should see following fields** 
+* In azure portal navigate to the < prefix>-backend-rg-->Open the CosmosDB resource (< prefix>-zdt-cmdb)-->Open the Query explorer and click on Run Query button as shown below.
+
        - Name
        - Email 
     
@@ -118,8 +120,8 @@ Run the following command specific to your environment.
 ![v2 edit](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/zd-v2-edit.png)
 
 ## STEP 3: DevOps team VERIFIES V2 is working fine. No production traffic to v2
-1. Go to Cosmos db and explore the data in Data Explorer section as follows. Verify application version field  :
-* In azure portal navigate to the < prefix>-backend-rg-->Open the CosmosDB resource (< prefix>-zdt-cmdb)-->Open the Data explorer as shown below.
+1. Go to Cosmos db and explore the data in Query Explorer section as follows. Verify application version field  :
+* In azure portal navigate to the < prefix>-backend-rg-->Open the CosmosDB resource (< prefix>-zdt-cmdb)-->Open the Query explorer and click on Run Query button as shown below.
 
 ![v2 data](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/cosmosdb_v2.png)
    
