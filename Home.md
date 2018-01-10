@@ -53,8 +53,8 @@ The above script with add following components
 
 #### Monitors traffic: Verification steps
 1. Functional Acceptance Criteria :  
-     1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url. you should see following UI
-* In azure portal navigate to the < prefix>-workload-v1-rg-->{prefix}-webapp-v1 --> and click on URL field as as shown below.
+     1.1 Verify application is working  : Go to {prefix}-webapp-v1 and browse endpoint url.
+* In azure portal navigate to the < prefix>-workload-v1-rg-->{prefix}-webapp-v1 --> and click on URL field as as shown below. It will navigate to user list UI. 
 ![v1 list](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas/blob/master/images/webapp1_URL.png)
 
    **User List** 
