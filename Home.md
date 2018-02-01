@@ -9,10 +9,11 @@
 *  Provide a foundational Architecture to form the basis of new greenfield deployment patterns for NBME’s Azure adoption.
 
 ### b. Prerequisites 
-1. Access to codebase (download the code base)
-2. Azure tenant id and tenant domain name
-3. Azure subscription
-4. Access to subscription as Azure Active Directory global admin and password. (Global AD user should be granted Owner/Contributor access to the Azure Subscription. Left Navigation Bar > Subscriptions > Select subscription > Access Control (IAM) > **+ Add**
+1. A member (not a live/hotmail/gmail guest) user in the Azure Active Directory with the Directory role of Global AD Administrator.  
+2. Access to codebase (download the code base)
+3. Azure tenant id and tenant domain name
+4. Azure subscription
+5. Access to subscription as Azure Active Directory global admin and password. (Global AD user should be granted Owner/Contributor access to the Azure Subscription. Left Navigation Bar > Subscriptions > Select subscription > Access Control (IAM) > **+ Add**
 
 ### c. Deployment Steps
 1. Clone the master branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
