@@ -16,10 +16,24 @@
 5. Access to subscription as Azure Active Directory global admin and password. (Global AD user should be granted Owner/Contributor access to the Azure Subscription. Left Navigation Bar > Subscriptions > Select subscription > Access Control (IAM) > **+ Add**
 
 ### c. Deployment Steps
-If you are running from Azure CloudShell
+#### a. If you are running from Azure CloudShell
+1. Navigate to-  
 ```
 cd $Home\Downloads
 ```
+
+2. Clone the master branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
+```
+git clone  https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas
+````
+
+3. Navigate to deployment folder.
+```
+cd $Home\Downloads\zero-downtime-azure-paas\deployment
+```
+
+#### b.If you are running from Windows PowerShell 
+
 1. Clone the master branch of [zero-downtime-azure-paas](https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas) repository using following command.
 ```
 git clone  https://github.com/AvyanConsultingCorp/zero-downtime-azure-paas
