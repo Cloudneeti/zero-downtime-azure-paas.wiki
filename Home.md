@@ -47,16 +47,9 @@ Split-Path($PWD) | ls -Recurse -Filter *.ps1 | Unblock-File
 # Demo Scenarios
 ## 1 STEP 1: Site Admin DEPLOYS entire stack containing V1 
   **deploy time:** 20-25 min  
-If you are running from Windows PowerShell. Run the following command to install required modules.
+If you are running from Windows PowerShell. Run the following command to install required modules else go to the deploy command directly-
 ```
-.\NBME-Demo.ps1 -Command InstallModules -packageVersion v1 `
-                -deploymentPrefix 'prefix' `
-                -globalAdminEmail '{your_email_id_access_to_tenant_domain}' `
-                -tenantId '{active directory tenant id}' `
-                -subscriptionId '{subscription id}' `
-                -tenantDomain '{tenant domain name}' `
-                -deploymentPassword '{alphanumeric password}' `
-                -location 'eastus' `
+.\Deploy.ps1 -installModules
 
 ```
 Then Run the following command specific to your environment.  
